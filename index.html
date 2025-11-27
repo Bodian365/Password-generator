@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Password generator</title>
+  </head>
+  <body>
+    <form class="container">
+      <h1 class="main-heading">Password generator</h1>
+
+      <div class="password-container">
+        <span class="copy-btn">click to copy</span>
+        <input
+          class="password-area"
+          type="text"
+          id="password"
+          disabled
+          placeholder="Your password"
+        />
+      </div>
+
+      <div class="input-range-wrapper">
+        <label class="conditions" for="password-length"
+          >Length: <span class="length-num">16</span></label
+        >
+        <div class="range-wrapper">
+          <span>8</span>
+          <input
+            class="range"
+            type="range"
+            name="password-length"
+            id="password-length"
+            min="8"
+            max="24"
+          />
+          <span>24</span>
+        </div>
+      </div>
+
+      <span class="conditions uppercase-text">Settings</span>
+      <div class="wrapper">
+        <div class="setting-wrapper">
+          <span class="desc-cond"
+            ><label for="include_uppercase">Include Uppercase</label></span
+          >
+          <label class="switch">
+            <input
+              class="include_uppercase"
+              type="checkbox"
+              id="include_uppercase"
+            />
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <div class="setting-wrapper">
+          <span class="desc-cond"
+            ><label for="include_lowercase">Include Lowercase</label></span
+          >
+          <label class="switch">
+            <input
+              class="include_lowercase"
+              type="checkbox"
+              id="include_lowercase"
+            />
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <div class="setting-wrapper">
+          <span class="desc-cond"
+            ><label for="include_numbers">Include Numbers</label></span
+          >
+          <label class="switch">
+            <input
+              class="include_numbers"
+              type="checkbox"
+              id="include_numbers"
+            />
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <div class="setting-wrapper">
+          <span class="desc-cond"
+            ><label for="include_symbols">Include Symbols</label></span
+          >
+          <label class="switch">
+            <input
+              class="include_symbols"
+              type="checkbox"
+              id="include_symbols"
+            />
+            <span class="slider round"></span>
+          </label>
+        </div>
+      </div>
+
+      <button class="btn-form uppercase-text">Create password</button>
+    </form>
+    <div class="show-message">
+      <span class="show-message-text">Some text</span>
+    </div>
+    <script src="scrypt.js"></script>
+  </body>
+</html>
